@@ -1,0 +1,5 @@
+namespace: app-dev
+
+resources:
+- ../../base
+- configmap.yaml
